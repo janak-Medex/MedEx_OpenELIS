@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openElisGlobalPlugin>
+<version>1.0</version>
+<analyzerImporter>
+<extension_point path="org.openelisglobal.plugin.AnalyzerImporterPlugin" >
+	<extension path="oe.plugin.analyzer.WeberAnalyzer" />	
+	<description value="Just a made up analyzer" />
+</extension_point>
+</analyzerImporter>
+<menu>
+    <extension_point path="org.openelisglobal.plugin.MenuPlugin" >
+	<extension path="oe.plugin.analyzer.WeberMenu" />	
+	<description value="Menu for Weber Analyzer" />
+</extension_point>
+</menu>
+</openElisGlobalPlugin>

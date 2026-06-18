@@ -1,0 +1,49 @@
+{
+  "analyzer": {
+    "name": "Mindray BS-200",
+    "model": "BS-200",
+    "manufacturer": "Mindray",
+    "category": "CHEMISTRY"
+  },
+  "protocol": {
+    "type": "HL7",
+    "version": "2.3.1",
+    "transport": "TCP"
+  },
+  "identification": {
+    "hl7_sending_app": "MINDRAY",
+    "hl7_sending_facility": "BS-200"
+  },
+  "profile": "hl7/mindray-bs200",
+  "seedValues": {
+    "CREA": 1.1,
+    "ALT": 32,
+    "AST": 28,
+    "GLU": 92,
+    "UREA": 15,
+    "ALB": 4.2,
+    "TP": 7.1,
+    "TBIL": 0.7
+  },
+  "testPatient": {
+    "id": "PAT003",
+    "name": "RABE^FARA",
+    "sex": "M",
+    "dob": "19750810"
+  },
+  "testSample": {
+    "id": "41",
+    "type": "CHEM^CHEMISTRY PANEL"
+  },
+  "qc_controls": [
+    {
+      "field_code": "GLU",
+      "lot_number": "LOT-GLU-N",
+      "level": "NORMAL",
+      "level_name": "Normal Glucose Control",
+      "target": 100.0,
+      "sd": 5.0,
+      "unit": "mg/dL"
+    }
+  ]
+}

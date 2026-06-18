@@ -1,0 +1,38 @@
+{
+  "analyzer": {
+    "name": "Mindray BS-300",
+    "model": "BS-300",
+    "manufacturer": "Mindray",
+    "category": "CHEMISTRY"
+  },
+  "protocol": {
+    "type": "HL7",
+    "version": "2.3.1",
+    "transport": "TCP"
+  },
+  "identification": {
+    "hl7_sending_app": "MINDRAY",
+    "hl7_sending_facility": "BS-300"
+  },
+  "profile": "hl7/mindray-bs300",
+  "seedValues": {
+    "CREA": 0.8,
+    "ALT": 19,
+    "AST": 24,
+    "GLU": 88,
+    "UREA": 12,
+    "ALB": 4.5,
+    "TP": 6.8,
+    "TBIL": 0.5
+  },
+  "testPatient": {
+    "id": "PAT004",
+    "name": "NIRINA^HERY",
+    "sex": "F",
+    "dob": "19880305"
+  },
+  "testSample": {
+    "id": "42",
+    "type": "CHEM^CHEMISTRY PANEL"
+  }
+}
